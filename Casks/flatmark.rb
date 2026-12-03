@@ -1,13 +1,13 @@
-# Generated with JReleaser 1.26.0 at 2026-09-25T12:36:26.116699759Z
+# Generated with JReleaser 1.27.0 at 2026-12-03T09:24:20.584574513Z
 
 
 cask "flatmark" do
   desc "Static site generator"
   homepage "https://sake92.github.io/flatmark/"
-  url "https://github.com/sake92/flatmark/releases/download/v0.3.0/flatmark-1.0.0.pkg",
+  url "https://github.com/sake92/flatmark/releases/download/v0.4.0/flatmark-1.0.0.pkg",
       verified: "github.com"
-  version "0.3.0"
-  sha256 "0224e78b1da7332f4271abc32a3ce289ec963e7c9853bea4e5853fb05c29dfc1"
+  version "0.4.0"
+  sha256 "ff0ea1c4ea4a36914af9456f8671604a1dcada9cac7c325796b7e4443c414507"
   name "Flatmark"
 
 
